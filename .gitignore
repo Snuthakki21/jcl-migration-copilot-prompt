@@ -1,0 +1,10 @@
+# Keep this repository documentation-only. Use a separate private work folder.
+*
+!/.gitignore
+!/README.md
+!/JCL-Migration-Copilot-Prompt.md
+!/docs/
+!/docs/SETUP.md
+!/docs/VERIFICATION.md
+!/examples/
+!/examples/master-flow.txt
